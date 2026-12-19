@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="504" viewBox="0 0 960 504">
+  <title>Reward model families and their roles in language model development</title>
+  <rect width="960" height="504" fill="#fff"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" fill="#273853">
+    <text x="480" y="57" font-size="37" font-weight="700">Reward models for language models</text>
+    <g stroke="#698099" stroke-width="3" fill="none">
+      <path d="M480 75v42M164 132v-30h632v30M480 101v31"/>
+      <path d="M164 245v40h632v-40M480 245v66"/>
+    </g>
+    <g stroke-width="2">
+      <rect x="18" y="132" width="292" height="115" rx="16" fill="#dbf5f1" stroke="#68c4b0"/>
+      <rect x="334" y="132" width="292" height="115" rx="16" fill="#e7ecff" stroke="#849ce2"/>
+      <rect x="650" y="132" width="292" height="115" rx="16" fill="#fceadf" stroke="#ebad80"/>
+    </g>
+    <g font-weight="700" font-size="30">
+      <text x="164" y="181">Discriminative</text>
+      <text x="480" y="181">Generative</text>
+      <text x="796" y="181">Implicit</text>
+    </g>
+    <g font-size="23">
+      <text x="164" y="218">Predict a score</text><text x="480" y="218">Generate feedback</text><text x="796" y="218">Infer a reward</text>
+    </g>
+    <rect x="18" y="311" width="924" height="164" rx="17" fill="#f2f5f9"/>
+    <text x="480" y="355" font-size="28" font-weight="700">Applications</text>
+    <g fill="#fff" stroke="#bccada" stroke-width="2">
+      <rect x="40" y="378" width="250" height="70" rx="10"/><rect x="306" y="378" width="344" height="70" rx="10"/><rect x="666" y="378" width="254" height="70" rx="10"/>
+    </g>
+    <g font-size="25"><text x="165" y="422">Data selection</text><text x="478" y="422">Reinforcement learning</text><text x="793" y="422">Answer ranking</text></g>
+  </g>
+</svg>

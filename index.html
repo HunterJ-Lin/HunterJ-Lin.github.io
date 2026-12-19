@@ -1,440 +1,635 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta content="IE=5.0000" http-equiv="X-UA-Compatible">
-    <meta name="description" content="">
-    <link href="css/tlzdoc.css" rel="stylesheet" type="text/css">
-    <title>Jianghang Lin 林将航's Homepage</title>
-    <meta name="GENERATOR" content="MSHTML 11.00.10570.1001">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050a12">
+  <title>Jianghang Lin 林将航 · Multimodal LLMs &amp; Synthetic Data</title>
+  <meta name="description" content="Jianghang Lin, Ph.D. student at Xiamen University. Research on multimodal large language models, synthetic training data and visual perception.">
+  <meta name="author" content="Jianghang Lin">
+  <meta property="og:title" content="Jianghang Lin 林将航 · Multimodal LLMs &amp; Synthetic Data">
+  <meta property="og:description" content="Research and publications on multimodal large language models, synthetic data and visual perception by Jianghang Lin at Xiamen University.">
+  <meta property="og:type" content="profile">
+  <link rel="icon" href="images/jl.svg">
+  <link rel="preload" href="fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="images/art/humpback.webp" as="image">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/site.js"></script>
+  <script defer src="js/field.js"></script>
 </head>
-
 <body>
-<div id="layout-content" style="margin-top: 25px;">
-    <table cellspacing="10px">
-        <tr>
-            <td><img src="images/avatar_white.jpg" alt="linjianghang pic" style="vertical-align:left;width:180px;height:240px;"
-                    title="linjianghang"></td>
-            <td style="width: 100%;">
-                <h3>Jianghang Lin | 林将航</h3>
-                <br>
-                <a href="http://mac.xmu.edu.cn" target="_blank">Media Analytics and Computing (MAC) Lab</a>, Xiamen University, Xiamen, China.
-                <br>
-                Emails: hunterjlin007 AT gmail.com (best), hunterjlin007 AT stu.xmu.edu.cn
-                <br>
-                [<a href="https://scholar.google.com/citations?user=hxZ-5AkAAAAJ&amp;hl=zh-CN" target="_blank">Google Scholar</a>]&nbsp;&nbsp;[<a
-                    href="https://github.com/HunterJ-Lin" target="_blank">GitHub</a>]&nbsp;&nbsp;[<a href="" target="_blank">Curriculum Vitae</a>] (Last updated on 20 December, 2026)
-            </td>
-            <td>
-                <div style="text-align:center;">
-                    <a href="https://info.flagcounter.com/nOqi"><img src="https://s11.flagcounter.com/count2/nOqi/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_0/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
-                </div>
-            </td>
-        </tr>
-    </table>
-<div id="layout-content" style="margin-top: 25px;">
-<h4>[<a style=" color:#9D849A;" href="#biography">Biography</a>] [<a style=" color:#9D849A;" href="#publications">Publications</a>] [<a style=" color:#9D849A;" href="#honors_and_awards">Honors and Awards</a>] </h4>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="M1 9 12 3.5 23 9 12 14.5zM5 11v6q7 6 14 0v-6M22 10v6"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .7C5.7.7.6 5.8.6 12.1c0 5 3.3 9.3 7.8 10.8.6.1.8-.2.8-.5v-2.1c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 1.7 2.7 1.2 3.4.9.1-.7.4-1.2.7-1.5-2.5-.3-5.2-1.3-5.2-5.6 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.7 0C17.1 5 18 5.3 18 5.3c.7 1.6.3 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.3-2.6 5.3-5.2 5.6.5.4.8 1.1.8 2.1v3.2c0 .3.2.6.8.5a11.4 11.4 0 0 0-3.7-22.2Z"/></symbol>
+    <symbol id="lens" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1"/></symbol>
+    <symbol id="world" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5m-5 11h5v-5M9 20H4v-5"/></symbol>
+  </svg>
+  <a href="#publications" class="skip"><span class="en">Skip to publications</span><span class="zh">跳到论文列表</span></a>
+  <header class="mast">
+    <div class="wrap topbar">
+      <a class="brand" href="#home" aria-label="林将航 · Jianghang Lin, home"><img src="images/jl.svg" alt="" width="49" height="34"><span lang="zh-CN">林将航</span></a>
+      <a id="flag" href="https://info.flagcounter.com/nOqi" target="_blank" rel="noopener noreferrer">
+        <img src="images/flag-counter.png" width="363" height="55" alt="Flag Counter · Visitors by country and region">
+        <span class="flag-label"><time datetime="2026-12-20"><span class="en">Snapshot</span><span class="zh">访客快照</span> 2026.12.20</time><span class="en">Visitors</span><span class="zh">访客分布</span></span>
+      </a>
+      <nav id="nav" aria-label="Main">
+        <a href="#home" aria-current="location"><span class="en">Home</span><span class="zh">首页</span></a>
+        <a href="#research"><span class="en">Research</span><span class="zh">研究方向</span></a>
+        <a href="#publications"><span class="en">Publications</span><span class="zh">论文</span></a>
+        <a href="#biography"><span class="en">Experience</span><span class="zh">经历</span></a>
+        <a href="#honors_and_awards"><span class="en">Honors</span><span class="zh">荣誉</span></a>
+      </nav>
+      <div class="actions">
+        <button type="button" id="language" class="js-only" aria-label="中文 · 切换到中文"><svg class="icon"><use href="#world"/></svg><span class="en" lang="zh-CN">中文</span><span class="zh">EN</span></button>
+        <a class="contact-link" href="#contact"><svg class="icon"><use href="#mail"/></svg><span class="en">Contact</span><span class="zh">联系我</span></a>
+        <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav" type="button"><i></i><i></i></button>
+      </div>
+    </div>
+  </header>
 
-<h2>Biography<a name="biography"></a>&nbsp;&nbsp;&nbsp;</h2>
-    <p style="text-indent:2em;"> I am currently a Ph.D. student in Computer Science and Technology at <a href="https://en.xmu.edu.cn/" target="_blank">Xiamen University</a>, advised by Prof. <a href="https://mac.xmu.edu.cn/ljcao/" target="_blank">Liujuan Cao</a> and Prof. <a href="https://mac.xmu.edu.cn/rrji_en/" target="_blank">Rongrong Ji</a>. My research focuses on multimodal large language models, weakly and semi-supervised learning, and vision-language alignment. Recently, I focus on AI4AI.</p>
-    <ul>
-        <li> 09/2023 -- Now: Ph.D. in Computer Science and Technology, <a href="https://en.xmu.edu.cn/" target="_blank">Xiamen University</a>, Xiamen, China (expected graduation: 06/2027) </li>
-        <li> 07/2026 -- Now: Research Intern, AI4AI (<a href="Naive-N0.5-Flash" target="_blank">Naive-N0.5-Flash</a>), Startup, <a href="https://naive.ai/en/" target="_blank">Naive AI.</a> </li>
-        <li> 05/2025 -- 04/2026: Research Intern, Medical Multimodal Large Language Models (<a href="https://arxiv.org/abs/2602.12705" target="_blank">MedXIAOHE</a>), Douyin - Xiaohe Health, Soaring Star Talent Program, <a href="https://www.bytedance.com/en/" target="_blank">ByteDance</a>, Shanghai, China </li>
-        <li> 01/2024 -- 05/2024: Research Intern, Industrial Defect Detection, Intelligent Manufacturing Department, <a href="https://www.catl.com/en/" target="_blank">CATL</a>, Ningde, China </li>
-        <li> 09/2020 -- 06/2023: M.S. in Pattern Recognition and Intelligent Systems, <a href="https://en.xmu.edu.cn/" target="_blank">Xiamen University</a>, Xiamen, China </li>
-        <li> 12/2022 -- 05/2023: Research Intern, Efficient Data Annotation, Intelligent Manufacturing Department, <a href="https://www.catl.com/en/" target="_blank">CATL</a>, Ningde, China </li>
-        <li> 02/2022 -- 08/2022: Research Intern in Open-Vocabulary Perception under the supervision of Dr. <a href="https://shenyunhang.github.io">Yunhang Shen</a>, <a href="https://open.youtu.qq.com/#/open" target="_blank">Tencent Youtu Lab</a> (CSIG), Shanghai, China </li>
-        <li> 07/2020 -- 09/2020: Development Intern, Routing Algorithm Development, <a href="https://www.ruijienetworks.com/" target="_blank">Ruijie Networks</a>, Fuzhou, China </li>
-        <li> 09/2016 -- 06/2020: B.S. in Software Engineering, <a href="https://en.fzu.edu.cn/" target="_blank">Fuzhou University</a>, Fuzhou, China </li>
-    </ul>
+  <main>
+    <section id="home" class="hero" aria-labelledby="name">
+      <canvas id="field" aria-hidden="true"></canvas>
+      <div class="wrap introduction">
+        <div class="intro">
+          <p class="eyebrow"><i></i><span class="en">Ph.D. Student <b>/</b> Xiamen University</span><span class="zh">厦门大学 <b>/</b> 计算机科学与技术博士生</span></p>
+          <h1 id="name">Jianghang Lin<span>.</span></h1>
+          <p class="lead en">I study how <em>multimodal large language models</em> interpret images and video, and how to improve them with <em>synthetic data</em>.</p>
+          <p class="lead zh">我研究<em>多模态大模型</em>如何理解图像和视频，以及如何用<em>合成数据</em>提升模型的感知与推理能力。</p>
+          <p class="affiliation en">I’m a fourth-year Ph.D. student in the <a href="https://mac.xmu.edu.cn/" target="_blank" rel="noopener">MAC Lab</a> at Xiamen University. At <a href="https://naive.ai/en/" target="_blank" rel="noopener">Naive AI</a>, I build and verify training data for research agents.</p>
+          <p class="affiliation zh">我是厦门大学<a href="https://mac.xmu.edu.cn/" target="_blank" rel="noopener">媒体分析与计算组</a>的博士四年级学生，目前在 <a href="https://naive.ai/en/" target="_blank" rel="noopener">Naive AI</a> 实习，为科研智能体构建和验证训练数据。</p>
+          <div class="primary-links">
+            <a href="#publications" class="primary"><span class="en">Publications</span><span class="zh">浏览论文</span><svg class="icon"><use href="#down"/></svg></a>
+            <a href="https://scholar.google.com/citations?user=hxZ-5AkAAAAJ&amp;hl=en" target="_blank" rel="noopener"><svg class="icon"><use href="#cap"/></svg><span class="en">Google Scholar</span><span class="zh">谷歌学术</span></a>
+            <a href="https://github.com/HunterJ-Lin" target="_blank" rel="noopener"><svg class="icon"><use href="#github"/></svg>GitHub</a>
+          </div>
+        </div>
+        <figure id="specimen" data-mode="original" aria-label="Humpback whale">
+          <img class="whale" src="images/art/humpback.webp" fetchpriority="high" width="1536" height="1024" alt="A blue humpback whale with light tracing its throat and outstretched fins">
+          <svg class="labels js-only" viewBox="0 0 1536 1024" aria-hidden="true">
+            <rect class="box"/>
+            <g id="tail">
+              <path class="mask" d="M1254 251 C1265 198 1196 188 1140 153 Q1080 117 1069 53 Q1065 31 1074 14 Q1077 9 1080 18 Q1086 42 1136 54 Q1159 61 1179 59 Q1194 67 1215 68 L1238 73 C1273 83 1294 104 1298 125 L1301 125 C1307 104 1327 80 1367 72 Q1390 72 1409 63 Q1426 65 1449 59 Q1499 52 1510 22 Q1513 14 1516 23 C1532 66 1498 128 1452 154 Q1413 178 1378 187 C1331 201 1319 226 1311 256 Q1284 268 1254 251Z"/>
+              <path class="guide" d="M880 90H1050L1180 133"/>
+            </g>
+            <g id="far">
+              <path class="mask" d="M240 512 Q280 552 338 580 C321 592 324 605 306 611 Q286 618 279 630 Q244 639 241 654 Q235 660 217 664 Q205 666 196 679 Q177 684 168 700 Q164 714 145 717 Q131 721 127 734 Q124 739 116 741 Q110 760 101 762 Q94 764 91 776 C86 788 73 783 73 776 Q73 766 68 761 Q72 746 69 739 Q67 730 76 720 Q79 713 76 704 Q75 698 84 688 Q90 682 87 670 Q85 661 94 656 Q109 647 111 636 Q111 626 122 618 Q135 610 133 596 Q130 582 147 578 Q165 575 170 564 Q173 555 185 552 Q201 549 211 537 Q217 523 230 520Z"/>
+              <path class="guide" d="M285 881V761L188 646"/>
+            </g>
+            <g id="near">
+              <path class="mask" d="M632 506 C612 468 648 431 689 444 Q758 464 799 500 C860 537 924 552 968 575 C1009 594 1016 621 1058 646 Q1101 668 1141 682 Q1169 691 1180 713 Q1189 729 1206 737 Q1227 748 1236 764 Q1249 781 1295 798 Q1316 804 1323 824 Q1326 833 1341 845 Q1354 880 1395 894 Q1420 902 1426 918 Q1433 932 1458 945 Q1469 951 1472 963 Q1475 972 1483 980 Q1494 1003 1452 998 Q1414 995 1388 982 Q1376 975 1354 973 Q1339 971 1329 960 Q1302 948 1284 944 Q1265 932 1235 936 Q1210 938 1196 913 Q1174 887 1143 882 Q1123 861 1084 866 Q1056 869 1044 845 Q1040 837 1022 823 Q1005 797 978 798 Q941 802 934 776 Q931 760 905 739 Q892 723 860 726 Q835 727 832 705 Q829 682 805 665 Q768 672 767 641 Q760 602 730 593 Q716 588 714 568 Q710 544 684 528 Q648 522 632 506Z"/>
+              <path class="guide" d="M820 881H852L1010 718"/>
+            </g>
+          </svg>
+          <div class="targets js-only" role="group" aria-label="Select a fin">
+            <button type="button" data-fin="tail" aria-pressed="false"><span class="en">Tail</span><span class="zh">尾鳍</span></button>
+            <button type="button" data-fin="far" aria-pressed="false"><span class="en">Far flipper</span><span class="zh">远侧胸鳍</span></button>
+            <button type="button" data-fin="near" aria-pressed="false"><span class="en">Near flipper</span><span class="zh">近侧胸鳍</span></button>
+          </div>
+          <figcaption hidden><span class="en">Humpback whale · Hand-drawn annotations</span><span class="zh">座头鲸 · 手工标注示例</span></figcaption>
+        </figure>
+      </div>
+      <div class="wrap hero-edge">
+        <a class="scroll-down" href="#research"><svg class="icon"><use href="#down"/></svg><span class="en">Scroll to explore</span><span class="zh">探索研究方向</span></a>
+        <div class="visual-control js-only">
+          <div class="modes" role="group" aria-label="Illustration modes">
+            <button type="button" data-view="original" aria-pressed="true"><span class="en">Original</span><span class="zh">原图</span></button>
+            <button type="button" data-view="box" aria-pressed="false"><span class="en">Grounding</span><span class="zh">文字定位</span></button>
+            <button type="button" data-view="mask" aria-pressed="false"><span class="en">Segmentation</span><span class="zh">像素分割</span></button>
+          </div>
+          <button id="motion" class="js-only" type="button" aria-label="Pause motion" title="Pause motion">
+            <svg class="icon" viewBox="0 0 24 24"><path class="pause" d="M8 6v12m8-12v12"/><path class="play" d="m7 5 11 7-11 7z"/></svg>
+          </button>
+        </div>
+      </div>
+    </section>
 
-<h2>Publications<a name="publications"></a>&nbsp;&nbsp;&nbsp;</h2>
-    <div class="sec-title">Conference</div>
-    <table class="pub_table">
-      <tbody>
-        <!-- 2027 -->
-          <tr class="year-row">
-              <td class="year-cell" colspan="2">
-                  <span class="year-line"></span>
-                  <span class="year-text">2027</span>
-                  <span class="year-line"></span>
-              </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/IVT-Guard.png" alt="IVT-Guard training pipeline" class="papericon"></td>
-            <td class="pub_td2"> Hongwei Niu, Yunpeng Luo, Hanjun Li, Ziyin Zhou, <font color="goldenrod">Jianghang Lin</font>, Lvpan Cai, Ke Yan<sup>✉</sup>, Shouhong Ding, Shengchuan Zhang, Liujuan Cao<sup>✉</sup>
-              <br><b>IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection</b>
-              <br> Proceedings of the 15th International Conference on Learning Representations (ICLR), 2027
-              <br>
-              [<a href="https://arxiv.org/pdf/2609.33585" target="_blank">pdf</a>]
-              [<a aria-disabled="true" title="Code link unavailable">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/Free4D.png" alt="Free4D framework for dynamic scene understanding" class="papericon"></td>
-            <td class="pub_td2"> Jiarui Chen<sup>*</sup>, You Shen<sup>*</sup>, Hanwen Hu<sup>*</sup>, Yansong Qu, <font color="goldenrod">Jianghang Lin</font>, Kai Ye, Jiayi Ji<sup>✉</sup>
-              <br><b>Free4D: Eliciting Dynamic Scene Understanding from Frozen Geometry Foundation Models</b>
-              <br> Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI), 2027
-              <br>
-              [<a aria-disabled="true" title="PDF link unavailable">pdf</a>]
-              [<a aria-disabled="true" title="Code link unavailable">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/CCER.png" alt="Counterfactual CoT Evidence Reuse (CCER) framework" class="papericon"></td>
-            <td class="pub_td2"> Kai Ye, Haoze Chen, <font color="goldenrod">Jianghang Lin</font>, Pingyang Dai<sup>✉</sup>, Liujuan Cao
-              <br><b>When Better Reasoning Fails: Calibrating Reasoning-Induced Answer Belief in Multimodal CoT</b>
-              <br> Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI), 2027
-              <br>
-              [<a aria-disabled="true" title="PDF link unavailable">pdf</a>]
-              [<a href="https://github.com/AHideoKuzeA/CCER-Counterfactual-CoT-Evidence-Reuse" target="_blank">code</a>]
-            </td>
-          </tr>
-        <!-- 2026 -->
-          <tr class="year-row">
-              <td class="year-cell" colspan="2">
-                  <span class="year-line"></span>
-                  <span class="year-text">2026</span>
-                  <span class="year-line"></span>
-              </td>
-          </tr>
-          <!-- ACM MM 2026 metadata: https://mac.xmu.edu.cn/papers.htm -->
-          <tr>
-            <td class="pub_td1"> <img src="images/Evol-SAM3.png" alt="EVOL-SAM3 framework" class="papericon"></td>
-            <td class="pub_td2"> Kai Ye, Xiaotong You, <font color="goldenrod">Jianghang Lin</font>, Jiayi Ji, Pingyang Dai, Liujuan Cao<sup>✉</sup>
-              <br><b>Evolving, Not Training: Training-Free Reasoning Segmentation via Evolutionary Prompting</b>
-              <br> Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), 2026
-              <br>
-              [<a href="https://arxiv.org/pdf/2512.24702" target="_blank">pdf</a>]
-              [<a href="https://github.com/AHideoKuzeA/Evol-SAM3" target="_blank">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/HieraVid.svg" alt="HieraVid framework" class="papericon"></td>
-            <td class="pub_td2"> Yansong Guo, Chaoyang Zhu, Jiayi Ji, <font color="goldenrod">Jianghang Lin</font>, Liujuan Cao<sup>✉</sup>
-              <br><b>HieraVid: Hierarchical Token Pruning for Fast Video Large Language Models</b>
-              <br> Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), 2026
-              <br>
-              [<a href="https://arxiv.org/pdf/2604.01881" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/SEA-Vision.png" alt="SEA-Vision benchmark overview" class="papericon"></td>
-            <td class="pub_td2"> Pengfei Yue<sup>*</sup>, Xingran Zhao<sup>*</sup>, Juntao Chen<sup>*</sup>, Peng Hou, Wang Longchao, <font color="goldenrod">Jianghang Lin</font>, Shengchuan Zhang<sup>✉</sup>, Anxiang Zeng, Liujuan Cao
-              <br><b>SEA-Vision: A Multilingual Benchmark for Comprehensive Document and Scene Text Understanding in Southeast Asia</b>
-              <br> IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026
-              <br>
-              [<a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yue_SEA-Vision_A_Multilingual_Benchmark_for_Comprehensive_Document_and_Scene_Text_CVPR_2026_paper.pdf" target="_blank">pdf</a>]
-              [<a href="https://github.com/Shopee-MUG/SEA-Vision" target="_blank">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-          <!-- ICASSP 2026 metadata: https://cmsworkshops.com/ICASSP2026/view_paper.php?PaperNum=11374 -->
-          <tr>
-            <td class="pub_td1"> <img src="images/MAC-SAM.png" alt="MAC-SAM framework" class="papericon"></td>
-            <td class="pub_td2"> Wenbin Lai, You Huang, <font color="goldenrod">Jianghang Lin</font>, Pengfei Yue, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao
-              <br><b>MAC-SAM: Mask-Aware Category-Guided Segment Anything Model for Interactive Image Segmentation</b>
-              <br> IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2026
-              <br>
-              [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11461543" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/PL-DC.png" class="papericon"></td>
-            <td class="pub_td2">  <font color="goldenrod">Jianghang Lin</font>, Yilin Lu, Chaoyang Zhu, Yunhang Shen, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao
-              <br><b>Robust Pseudo-Labeling via Decoupled Class-Aware Filtering and Dynamic Category Correction</b>
-              <br> Proceedings of the 40th AAAl Conference on Artificial Intelligence (AAAI, <font color="red"><b>Oral, 1.76%</b></font>), 2026
-              <br>
-              [<a href="https://ojs.aaai.org/index.php/AAAI/article/download/37630/41592" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/S2Teacher.png" class="papericon"></td>
-            <td class="pub_td2">  Yu Lin, <font color="goldenrod">Jianghang Lin</font>, Kai Ye, You Shen, Shengchuan Zhang, Liujuan Cao<sup>✉</sup>
-              <br><b>S<sup>2</sup>Teacher: Step-by-step Teacher for Sparsely Annotated Oriented Object Detection</b>
-              <br> Proceedings of the 40th AAAl Conference on Artificial Intelligence (AAAI, <font color="red"><b>Oral, 1.76%</b></font>), 2026
-              <br>
-              [<a href="https://ojs.aaai.org/index.php/AAAI/article/download/37634/41596" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/AnomalyPainter.png" class="papericon"></td>
-            <td class="pub_td2">  Zhangyu Lai, Yilin Lu, Xinyang Li, <font color="goldenrod">Jianghang Lin</font>, Yansong Qu, Ming Li, Liujuan Cao<sup>✉</sup>
-              <br><b>AnomalyPainter: Vision-Language-Diffusion Synergy for Realistic and Diverse Unseen Industrial Anomaly Synthesis</b>
-              <br> Proceedings of the 40th AAAl Conference on Artificial Intelligence (AAAI), 2026
-              <br>
-              [<a href="https://ojs.aaai.org/index.php/AAAI/article/download/37501/41463" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-            </td>
-          </tr>
-          <!-- PRCV 2025 proceedings were published in 2026: https://doi.org/10.1007/978-981-95-5567-3_5 -->
-          <tr>
-            <td class="pub_td1"> <img src="images/RIAS.png" alt="DQFormer framework for referring industrial anomaly segmentation" class="papericon"></td>
-            <td class="pub_td2"> Pengfei Yue, Xiaokang Jiang, Yilin Lu, <font color="goldenrod">Jianghang Lin</font>, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao
-              <br><b>Referring Industrial Anomaly Segmentation</b>
-              <br> Proceedings of the Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2025), 2026
-              <br>
-              [<a href="https://link.springer.com/content/pdf/10.1007/978-981-95-5567-3_5.pdf" target="_blank">pdf</a>]
-              [<a href="https://github.com/swagger-coder/RIAS-MVTec-Ref" target="_blank">code</a>]
-            </td>
-          </tr>
-        <!-- 2025 -->
-          <tr class="year-row">
-              <td class="year-cell" colspan="2">
-                  <span class="year-line"></span>
-                  <span class="year-text">2025</span>
-                  <span class="year-line"></span>
-              </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/WhatYouPerceiveIsWhatYouConceive.png" class="papericon"></td>
-            <td class="pub_td2">  <font color="goldenrod">Jianghang Lin</font>, Yue Hu, Jiangtao Shen, Yunhang Shen, Liujuan Cao<sup>✉</sup>, Shengchuan Zhang, Rongrong Ji
-              <br><b>What You Perceive Is What You Conceive: A Cognition-Inspired Framework for Open Vocabulary Image Segmentation</b>
-              <br> Proceedings of the 33st ACM International Conference on Multimedia (ACM MM, <font color="red"><b>Oral</b></font>), 2025
-              <br>
-              [<a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754840" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/GAA.jpg" class="papericon"></td>
-            <td class="pub_td2">  Yilin Lu<sup>*</sup>, <font color="goldenrod">Jianghang Lin<sup>*</sup></font>, Linhuang Xie, Kai Zhao, Yansong Qu, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao, Rongrong Ji
-              <br><b>Generate Aligned Anomaly: Region-Guided Few-Shot Anomaly Image-Mask Pair Synthesis for Industrial Inspection</b>
-              <br> Proceedings of the 33st ACM International Conference on Multimedia (ACM MM, <font color="red"><b>Oral</b></font>), 2025
-              <br>
-              [<a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754920" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/EOV-Seg.png" class="papericon"></td>
-            <td class="pub_td2"> Hongwei Niu<sup>*</sup>, Jie Hu<sup>*</sup>, <font color="goldenrod">Jianghang Lin<sup>*</sup></font>, Guannan Jiang, Shengchuan Zhang<sup>✉</sup>
-              <br><b>EOV-Seg: Efficient Open-Vocabulary Panoptic Segmentation</b>
-              <br> Proceedings of the 39th AAAl Conference on Artificial Intelligence (AAAI), 2025
-              <br>
-              [<a href="https://ojs.aaai.org/index.php/AAAI/article/download/32669/34824" target="_blank">pdf</a>]
-              [<a href="https://github.com/nhw649/EOV-Seg" target="_blank">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/SCSD.png" class="papericon"></td>
-            <td class="pub_td2"> Hongwei Niu<sup>*</sup>, Linhuang Xie<sup>*</sup>, <font color="goldenrod">Jianghang Lin<sup>*</sup></font>, Shengchuan Zhang<sup>✉</sup>
-              <br><b>Exploring Semantic Consistency and Style Diversity for Domain Generalized Semantic Segmentation</b>
-              <br> Proceedings of the 39th AAAl Conference on Artificial Intelligence (AAAI), 2025
-              <br>
-              [<a href="https://ojs.aaai.org/index.php/AAAI/article/download/32668/34823" target="_blank">pdf</a>]
-              [<a href="https://github.com/nhw649/SCSD" target="_blank">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/U-SAM.png" class="papericon"></td>
-            <td class="pub_td2"> Xiaofeng Jin, Jie Hu, <font color="goldenrod">Jianghang Lin</font>, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao
-              <br><b>U-SAM: Upgrade Segment Anything Model With Semantic-Aware and Memory-Efficient</b>
-              <br> IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2025
-              <br>
-              [<a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10889270" target="_blank">pdf</a>]
-              [<a href="" target="_blank">code</a>]
-            </td>
-          </tr>
-        <!-- 2024 -->
-          <tr class="year-row">
-              <td class="year-cell" colspan="2">
-                  <span class="year-line"></span>
-                  <span class="year-text">2024</span>
-                  <span class="year-line"></span>
-              </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/WSOVOD.png" class="papericon"></td>
-            <td class="pub_td2"> <font color="goldenrod">Jianghang Lin</font>, Yunhang Shen, Bingquan Wang, Shaohui Lin, Ke Li, Liujuan Cao<sup>✉</sup>
-              <br><b>Weakly Supervised Open-Vocabulary Object Detection</b>
-              <br> Proceedings of the 38th AAAl Conference on Artificial Intelligence (AAAI), 2024
-              <br>
-              [<a href="https://ojs.aaai.org/index.php/AAAI/article/view/28127/28257" target="_blank">pdf</a>]
-              [<a href="https://github.com/HunterJ-Lin/WSOVOD" target="_blank">code</a>]
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/ASRIS.jpg" class="papericon"></td>
-            <td class="pub_td2"> Pengfei Yue<sup>*</sup>, <font color="goldenrod">Jianghang Lin<sup>*</sup></font>, Shengchuan Zhang<sup>✉</sup>, Jie Hu, Yilin Lu, Hongwei Niu, Haixin Ding, Yan Zhang, Guannan Jiang, Liujuan Cao, Rongrong Ji
-              <br><b>Adaptive Selection based Referring lmage Segmentation</b>
-              <br>Proceedings of the 32st ACM International Conference on Multimedia (ACM MM), 2024
-              <br>
-              [<a href="https://dl.acm.org/doi/pdf/10.1145/3664647.3680850" target="_blank">pdf</a>]
-              [<a href="https://github.com/swagger-coder/ASDA" target="_blank">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/GOI.png" class="papericon"></td>
-            <td class="pub_td2"> Yansong Qu<sup>*</sup>, Shaohui Dai<sup>*</sup>, Xinyang Li, <font color="goldenrod">Jianghang Lin</font>, Liujuan Cao<sup>✉</sup>, Shengchuan Zhang, Rongrong Ji
-              <br><b>GOI: Find 3D Gaussians of Interest with an Optimizable Open-vocabulary Semantic-space Hyperplane</b>
-              <br>Proceedings of the 32st ACM International Conference on Multimedia (ACM MM), 2024
-              <br>
-              [<a href="https://dl.acm.org/doi/pdf/10.1145/3664647.3680852" target="_blank">pdf</a>]
-              [<a href="https://github.com/Quyans/GOI-Hyperplane" target="_blank">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-        <!-- 2022 -->
-          <tr class="year-row">
-              <td class="year-cell" colspan="2">
-                  <span class="year-line"></span>
-                  <span class="year-text">2022</span>
-                  <span class="year-line"></span>
-              </td>
-          </tr>
-          <tr>
-            <td class="pub_td1"> <img src="images/ActiveTeacher.png" class="papericon"></td>
-            <td class="pub_td2"> Peng Mi<sup>*</sup>, <font color="goldenrod">Jianghang Lin<sup>*</sup></font>, Yiyi Zhou<sup>*</sup>, Yunhang Shen, Gen Luo, Xiaoshuai Sun, Liujuan Cao<sup>✉</sup>, Rongrong Fu, Qiang Xu, Rongrong Ji
-              <br><b>Active Teacher for Semi-Supervised Object Detection</b>
-              <br>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022
-              <br>
-              [<a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Mi_Active_Teacher_for_Semi-Supervised_Object_Detection_CVPR_2022_paper.pdf" target="_blank">pdf</a>]
-              [<a href="https://github.com/HunterJ-Lin/ActiveTeacher" target="_blank">code</a>]
-              (<sup>*</sup>Equal Contribution)
-            </td>
-          </tr>
-      </tbody>
-    </table>
-<!-- ------------------------------------------------------------------------------------------------------ -->
-    <!-- <h3>Journal</h3>
-    <table class="pub_table">
-        <tbody>     
-            <tr>
-                <td class="pub_td1"> <img src="./imgs/TNNLS18_MDAL.png" class="papericon"></td>
-                <td class="pub_td2">Shengchuan Zhang, Rongrong Ji<sup>✉</sup>, <font color="goldenrod">Jie Hu</font>, Xiaoqiang Lu, Xuelong Li
-                <br><b>Face Sketch Synthesis by Multidomain Adversarial Learning</b>
-                <br>IEEE Transactions on Neural Networks and Learning Systems (TNNLS), 2018
-                <br>
-                [<a href="https://ieeexplore.ieee.org/abstract/document/8478205" target="_blank">pdf</a>]	 
-                [<a href="https://github.com/hujiecpp/MDAL" target="_blank">code</a>]                    
-                </td>
-            </tr>
-        </tbody>
-    </table> -->
-<!-- ------------------------------------------------------------------------------------------------------ -->
-    <div class="sec-title">Preprint</div>
-    <table class="pub_table">
-        <tbody>
-            <!-- 2026 -->
-            <tr class="year-row">
-                <td class="year-cell" colspan="2">
-                    <span class="year-line"></span>
-                    <span class="year-text">2026</span>
-                    <span class="year-line"></span>
-                </td>
-            </tr>
-            <tr>
-                <td class="pub_td1"> <img src="images/DLD-RL.png" alt="DLD-RL framework" class="papericon"></td>
-                <td class="pub_td2">Zihan Wang<sup>*</sup>, Hao Wang<sup>*</sup>, Boyuan Jiang, Yiqun Zhang, Shi Feng<sup>✉</sup>, Xiaocui Yang, Yiwen Ye, <font color="goldenrod">Jianghang Lin</font>, Xiaozhong Ji, Jinghao Lin, Kai Wu
-                <br><b>Boosting Deepresearch and LongContext Ability with Self-Generated Deepresearch Rollouts Traces</b>
-                <br>arXiv preprint arXiv:2609.20844, 2026
-                <br>
-                [<a href="https://arxiv.org/pdf/2609.20844" target="_blank">arXiv</a>]
-                [<a href="" target="_blank">code</a>]
-                (<sup>*</sup>Equal Contribution)
-                </td>
-            </tr>
-            <tr>
-                <td class="pub_td1"> <img src="images/MoHallBench.png" alt="MoHallBench evaluation pipeline" class="papericon"></td>
-                <td class="pub_td2">Sihan Chen, Jiale Li, <font color="goldenrod">Jianghang Lin</font>, Mengyuan Liu<sup>✉</sup>
-                <br><b>MoHallBench: A Benchmark for Motion Hallucination in Video Large Language Models</b>
-                <br>arXiv preprint arXiv:2607.01117, 2026
-                <br>
-                [<a href="https://arxiv.org/pdf/2607.01117" target="_blank">arXiv</a>]
-                [<a href="" target="_blank">code</a>]
-                </td>
-            </tr>
-            <tr>
-                <td class="pub_td1"> <img src="images/Active-SAOOD.png" alt="Active-SAOOD framework" class="papericon"></td>
-                <td class="pub_td2">Yu Lin, <font color="goldenrod">Jianghang Lin</font>, Kai Ye, Shengchuan Zhang, Liujuan Cao<sup>✉</sup>
-                <br><b>Active-SAOOD: Active Sparsely Annotated Oriented Object Detection in Remote Sensing Images</b>
-                <br>arXiv preprint arXiv:2605.10162, 2026
-                <br>
-                [<a href="https://arxiv.org/pdf/2605.10162" target="_blank">arXiv</a>]
-                [<a href="" target="_blank">code</a>]
-                </td>
-            </tr>
-            <tr>
-                <td class="pub_td1"> <img src="images/MedicalEntityTree.png" alt="Entity-Centric Medical Data Engineering framework" class="papericon"></td>
-                <td class="pub_td2"><font color="goldenrod">Jianghang Lin<sup>*</sup></font>, Haihua Yang<sup>*</sup>, Deli Yu, Kai Wu, Kai Ye, Jinghao Lin, Zihan Wang, Yuhang Wu, Liujuan Cao<sup>✉</sup>
-                <br><b>Learning from Medical Entity Trees: An Entity-Centric Medical Data Engineering Framework for MLLMs</b>
-                <br>arXiv preprint arXiv:2604.25296, 2026
-                <br>
-                [<a href="https://arxiv.org/pdf/2604.25296" target="_blank">arXiv</a>]
-                [<a href="" target="_blank">code</a>]
-                (<sup>*</sup>Equal Contribution)
-                </td>
-            </tr>
-            <!-- 2025 -->
-            <tr class="year-row">
-                <td class="year-cell" colspan="2">
-                    <span class="year-line"></span>
-                    <span class="year-text">2025</span>
-                    <span class="year-line"></span>
-                </td>
-            </tr>
-            <tr>
-                <td class="pub_td1"> <img src="images/LRB-WREL.png" alt="LRB-WREL framework" class="papericon"></td>
-                <td class="pub_td2">Kai Ye, Bowen Liu, <font color="goldenrod">Jianghang Lin</font>, Jiayi Ji, Pingyang Dai, Liujuan Cao<sup>✉</sup>
-                <br><b>Understanding What Is Not Said: Referring Remote Sensing Image Segmentation with Scarce Expressions</b>
-                <br>arXiv preprint arXiv:2510.22760, 2025
-                <br>
-                [<a href="https://arxiv.org/pdf/2510.22760" target="_blank">arXiv</a>]
-                [<a href="" target="_blank">code</a>]
-                </td>
-            </tr>
-            <!-- 2024 -->
-            <tr class="year-row">
-                <td class="year-cell" colspan="2">
-                    <span class="year-line"></span>
-                    <span class="year-text">2024</span>
-                    <span class="year-line"></span>
-                </td>
-            </tr>
-            <tr>
-                <td class="pub_td1"> <img src="images/HUWSOD.png" class="papericon"></td>
-                <td class="pub_td2">Liujuan Cao, <font color="goldenrod">Jianghang Lin</font>, Zebo Hong, Yunhang Shen<sup>✉</sup>, Shaohui Lin, Chao Chen, Rongrong Ji
-                <br><b>HUWSOD: Holistic Self-training for Unified Weakly Supervised Object Detection</b>
-                <br>arXiv preprint arXiv:2406.19394, 2024
-                <br>
-                [<a href="https://arxiv.org/pdf/2406.19394" target="_blank">arXiv</a>]
-                [<a href="https://github.com/shenyunhang/HUWSOD" target="_blank">code</a>]
-                </td>
-            </tr>   	
-            <tr>
-                <td class="pub_td1"> <img src="images/DGSSIS.png" class="papericon"></td>
-                <td class="pub_td2">Xin Chen, Jie Hu, Xiawu Zheng, <font color="goldenrod">Jianghang Lin</font>, Liujuan Cao<sup>✉</sup>, Rongrong Ji
-                <br><b>Depth-Guided Semi-Supervised Instance Segmentation</b>
-                <br>arXiv preprint arXiv:2406.17413, 2024
-                <br>
-                [<a href="https://arxiv.org/pdf/2406.17413" target="_blank">arXiv</a>]
-                [<a href="" target="_blank">code</a>]
-                </td>
-            </tr>     
-        </tbody>
-    </table>
+    <section id="research" class="block wrap">
+      <div class="section-head">
+        <h2><span class="en">Research areas</span><span class="zh">研究方向</span></h2>
+        <a class="quiet-link" href="#publications" id="all-papers"><span class="en">All publications</span><span class="zh">全部论文</span><svg class="icon"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="areas">
+        <a href="#publications" data-area="mllm" data-aliases="MLLM MLLMs multimodal large language models 多模态大语言模型">
+          <img src="images/art/reason.webp" alt="" width="920" height="460">
+          <div class="area-text">
+            <h3><span class="en">Multimodal LLMs</span><span class="zh">多模态大模型</span></h3>
+            <p class="en">I test how well models read documents, follow actions in video and use visual evidence to answer questions.</p>
+            <p class="zh">研究模型如何读懂文档、理解视频中的动作，并依据画面中的证据回答问题。</p>
+            <span class="area-link js-only"><span class="area-count"></span><svg class="icon"><use href="#arrow"/></svg></span>
+          </div>
+        </a>
+        <a href="#publications" data-area="synthetic" data-aliases="data synthesis synthetic training data 数据合成">
+          <img src="images/art/ai.webp" alt="" width="920" height="460">
+          <div class="area-text">
+            <h3><span class="en">Synthetic data</span><span class="zh">合成数据</span></h3>
+            <p class="en">I generate training examples that are hard to collect, from images with matching masks to question–answer pairs and reasoning traces.</p>
+            <p class="zh">生成带掩码的图像、视觉问答样本和推理轨迹，为模型补充难以采集的训练数据。</p>
+            <span class="area-link js-only"><span class="area-count"></span><svg class="icon"><use href="#arrow"/></svg></span>
+          </div>
+        </a>
+        <a href="#publications" data-area="vision">
+          <img src="images/art/vision.webp" alt="" width="920" height="460">
+          <div class="area-text">
+            <h3><span class="en">Visual perception</span><span class="zh">视觉感知</span></h3>
+            <p class="en">I study how to detect and segment objects with few labels, including objects described in everyday language.</p>
+            <p class="zh">研究如何用有限的标注训练检测与分割模型，让它们根据自然语言描述找出目标。</p>
+            <span class="area-link js-only"><span class="area-count"></span><svg class="icon"><use href="#arrow"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </section>
 
-<h2>Honors and Awards<a name="honors_and_awards"></a>&nbsp;&nbsp;&nbsp;</h2>
-    <ul>
-        <li>  National Scholarship, 2025  </li>
-        <li>  First Prize in the 2025 China Youth Science and Technology Innovation Challenge Competition, 2025</li>
-        <li>  Second Prize of The 6th "China Software Cup" Software Design Competition for College Students, 2017  </li>
-        <li>  Second Prize of The 8th National College Students' service outsourcing entrepreneurship and innovation competition (P.R.China), 2017  </li> 
-    </ul>
-</div>
-</div>
-<footer style="text-align:center;">
-    <p>© Jianghang Lin 林将航</p>
-</footer>
+    <section id="publications" class="block wrap">
+      <div class="section-head">
+        <h2><span class="en">Publications</span><span class="zh">论文</span><sup id="count"></sup></h2>
+        <a href="https://dblp.org/pid/330/1196.html" class="quiet-link" rel="noopener" target="_blank">DBLP<svg class="icon"><use href="#out"/></svg></a>
+      </div>
+      <div class="filter-bar js-only">
+        <div id="kinds" role="group" aria-label="Publication type">
+          <button type="button" data-kind="all" aria-pressed="true"><span class="en">All types</span><span class="zh">全部类型</span></button>
+          <button type="button" data-kind="selected" aria-pressed="false"><span class="en">Selected</span><span class="zh">代表作</span></button>
+          <button type="button" data-kind="conference" aria-pressed="false"><span class="en">Conferences</span><span class="zh">会议</span></button>
+          <button type="button" data-kind="preprint" aria-pressed="false"><span class="en">Preprints</span><span class="zh">预印本</span></button>
+          <button type="button" data-kind="report" aria-pressed="false"><span class="en">Reports</span><span class="zh">技术报告</span></button>
+          <button type="button" data-kind="oral" aria-pressed="false"><span class="en">Oral</span><span class="zh">口头报告</span></button>
+        </div>
+        <label class="search"><svg class="icon"><use href="#lens"/></svg><input type="search" id="query" aria-label="Search papers" placeholder="Title, author, venue, year" autocomplete="off"></label>
+      </div>
+      <div id="topic" hidden><button type="button" id="clear-topic"><span></span><svg class="icon"><use href="#cross"/></svg></button></div>
+      <p id="result" role="status" class="visually-hidden"></p>
+      <div id="papers">
+        <article class="paper" id="p-ivt-guard" data-topics="mllm synthetic" data-kind="conference" data-keywords="IVT-Guard">
+          <a class="thumbnail" href="images/IVT-Guard.png" aria-label="View figure · IVT-Guard">
+            <img src="images/IVT-Guard.png" alt="IVT-Guard figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 15th International Conference on Learning Representations (ICLR), 2027">ICLR 2027</span></div>
+            <h3>IVT-Guard: All-in-One Reasoning Model for AI-Generated Content Detection</h3>
+            <p class="authors">Hongwei Niu, Yunpeng Luo, Hanjun Li, Ziyin Zhou, <strong>Jianghang Lin</strong>, Lvpan Cai, Ke Yan<sup>✉</sup>, Shouhong Ding, Shengchuan Zhang, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">IVT-Guard identifies signs of AI generation in images, video and text. To train it to explain its decisions, we generated reasoning traces for IVT-Set and checked whether they matched the evidence in each sample.</span><span class="zh">IVT-Guard 检测图像、视频和文本中的 AI 生成痕迹。为了让模型解释判断依据，我们为 IVT-Set 合成推理轨迹，逐条检验解释是否符合样本中的证据。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2609.33585" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-free4d" data-topics="vision" data-kind="conference" data-keywords="Free4D">
+          <a class="thumbnail" href="images/Free4D.png" aria-label="View figure · Free4D">
+            <img src="images/Free4D.png" alt="Free4D figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI), 2027">AAAI 2027</span></div>
+            <h3>Free4D: Eliciting Dynamic Scene Understanding from Frozen Geometry Foundation Models</h3>
+            <p class="authors">Jiarui Chen<sup>*</sup>, You Shen<sup>*</sup>, Hanwen Hu<sup>*</sup>, Yansong Qu, <strong>Jianghang Lin</strong>, Kai Ye, Jiayi Ji<sup>✉</sup></p>
+            <p class="summary"><span class="en">Camera motion can hide the movement of objects in a scene. Free4D combines motion cues and depth inconsistencies across views to recover moving objects without updating the geometry model.</span><span class="zh">相机运动会干扰对物体运动的判断。Free4D 结合运动线索与不同视角下的深度差异，在冻结几何模型的情况下提取运动前景。</span></p>
+            <div class="resources"><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-ccer" data-topics="mllm" data-kind="conference" data-keywords="CCER">
+          <a class="thumbnail" href="images/CCER.png" aria-label="View figure · CCER">
+            <img src="images/CCER.png" alt="CCER figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 41st AAAI Conference on Artificial Intelligence (AAAI), 2027">AAAI 2027</span></div>
+            <h3>When Better Reasoning Fails: Calibrating Reasoning-Induced Answer Belief in Multimodal CoT</h3>
+            <p class="authors">Kai Ye, Haoze Chen, <strong>Jianghang Lin</strong>, Pingyang Dai<sup>✉</sup>, Liujuan Cao</p>
+            <p class="summary"><span class="en">A model can explain the right answer and still choose the wrong one. CCER masks one part of the explanation at a time and reuses the passages that most affect the final decision.</span><span class="zh">模型写出正确的推理过程后，仍可能选错答案。CCER 逐段遮挡推理内容，观察答案分布如何变化，再让模型重读最影响判断的片段。</span></p>
+            <div class="resources"><a href="https://github.com/AHideoKuzeA/CCER-Counterfactual-CoT-Evidence-Reuse" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-evol-sam3" data-topics="mllm vision" data-kind="conference" data-keywords="Evol-SAM3">
+          <a class="thumbnail" href="images/Evol-SAM3.png" aria-label="View figure · Evol-SAM3">
+            <img src="images/Evol-SAM3.png" alt="Evol-SAM3 figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), 2026">ACM MM 2026</span></div>
+            <h3>Evolving, Not Training: Training-Free Reasoning Segmentation via Evolutionary Prompting</h3>
+            <p class="authors">Kai Ye, Xiaotong You, <strong>Jianghang Lin</strong>, Jiayi Ji, Pingyang Dai, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">Evol-SAM3 uses a multimodal LLM to compare candidate masks and refine prompts for SAM 3. This lets it locate indirectly described objects without additional training.</span><span class="zh">Evol-SAM3 用多模态大模型比较候选掩码，逐步改进给 SAM 3 的提示，无需额外训练就能分割间接描述的物体。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2512.24702" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/AHideoKuzeA/Evol-SAM3" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-hieravid" data-topics="mllm" data-kind="conference" data-keywords="HieraVid">
+          <a class="thumbnail" href="images/HieraVid.svg" aria-label="View figure · HieraVid">
+            <img src="images/HieraVid.svg" alt="HieraVid figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 34th ACM International Conference on Multimedia (ACM MM), 2026">ACM MM 2026</span></div>
+            <h3>HieraVid: Hierarchical Token Pruning for Fast Video Large Language Models</h3>
+            <p class="authors">Yansong Guo, Chaoyang Zhu, Jiayi Ji, <strong>Jianghang Lin</strong>, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">HieraVid removes redundant visual tokens across video segments, frames and model layers. Across four benchmarks, it retained over 98% of LLaVA-Video-7B’s performance with just 30% of the tokens.</span><span class="zh">HieraVid 在视频片段、帧和模型层三个层次筛去重复信息。在四项视频理解基准上，保留 30% 的 token 仍能达到 LLaVA-Video-7B 原始性能的 98% 以上。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2604.01881" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-sea-vision" data-topics="mllm" data-kind="conference" data-keywords="SEA-Vision">
+          <a class="thumbnail" href="images/SEA-Vision.png" aria-label="View figure · SEA-Vision">
+            <img src="images/SEA-Vision.png" alt="SEA-Vision figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026">CVPR 2026</span></div>
+            <h3>SEA-Vision: A Multilingual Benchmark for Comprehensive Document and Scene Text Understanding in Southeast Asia</h3>
+            <p class="authors">Pengfei Yue<sup>*</sup>, Xingran Zhao<sup>*</sup>, Juntao Chen<sup>*</sup>, Peng Hou, Wang Longchao, <strong>Jianghang Lin</strong>, Shengchuan Zhang<sup>✉</sup>, Anxiang Zeng, Liujuan Cao</p>
+            <p class="summary"><span class="en">Can a model read a document’s layout and reason about text in a photograph? SEA-Vision tests these skills across 11 Southeast Asian languages with 15,234 document pages and 7,496 question–answer pairs.</span><span class="zh">模型能读懂文档的版面结构，也能根据照片里的文字回答问题吗？SEA-Vision 用 15,234 页文档和 7,496 组问答，在 11 种东南亚语言上评测这两项能力。</span></p>
+            <div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Yue_SEA-Vision_A_Multilingual_Benchmark_for_Comprehensive_Document_and_Scene_Text_CVPR_2026_paper.pdf" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/Shopee-MUG/SEA-Vision" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-mac-sam" data-topics="vision" data-kind="conference" data-keywords="MAC-SAM">
+          <a class="thumbnail" href="images/MAC-SAM.png" aria-label="View figure · MAC-SAM">
+            <img src="images/MAC-SAM.png" alt="MAC-SAM figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2026">ICASSP 2026</span></div>
+            <h3>MAC-SAM: Mask-Aware Category-Guided Segment Anything Model for Interactive Image Segmentation</h3>
+            <p class="authors">Wenbin Lai, You Huang, <strong>Jianghang Lin</strong>, Pengfei Yue, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao</p>
+            <p class="summary"><span class="en">MAC-SAM uses mask information and category cues to guide interactive segmentation toward the object a user intends to select.</span><span class="zh">MAC-SAM 结合掩码信息与物体类别，引导交互式分割模型选中用户想要的对象。</span></p>
+            <div class="resources"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=11461543" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-pl-dc" data-topics="vision" data-selected data-kind="conference" data-keywords="PL-DC">
+          <a class="thumbnail" href="images/PL-DC.png" aria-label="View figure · PL-DC">
+            <img src="images/PL-DC.png" alt="PL-DC figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI, Oral, 1.76%), 2026">AAAI 2026</span><span class="oral">Oral, 1.76%</span></div>
+            <h3>Robust Pseudo-Labeling via Decoupled Class-Aware Filtering and Dynamic Category Correction</h3>
+            <p class="authors"><strong>Jianghang Lin</strong>, Yilin Lu, Chaoyang Zhu, Yunhang Shen, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao</p>
+            <p class="summary"><span class="en">A predicted mask can have a precise boundary but the wrong label. PL-DC scores mask and class quality separately and uses language descriptions to correct category mistakes.</span><span class="zh">伪标签可能勾准了轮廓，却认错了类别。PL-DC 分开评估掩码和类别的质量，再利用类别描述纠正分类错误。</span></p>
+            <div class="resources"><a href="https://ojs.aaai.org/index.php/AAAI/article/download/37630/41592" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/HunterJ-Lin/PL-DC" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-s2teacher" data-topics="vision" data-kind="conference" data-keywords="S2Teacher">
+          <a class="thumbnail" href="images/S2Teacher.png" aria-label="View figure · S2Teacher">
+            <img src="images/S2Teacher.png" alt="S2Teacher figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI, Oral, 1.76%), 2026">AAAI 2026</span><span class="oral">Oral, 1.76%</span></div>
+            <h3>S²Teacher: Step-by-step Teacher for Sparsely Annotated Oriented Object Detection</h3>
+            <p class="authors">Yu Lin, <strong>Jianghang Lin</strong>, Kai Ye, You Shen, Shengchuan Zhang, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">S²Teacher studies how a teacher model can guide a detector step by step when only some objects have oriented bounding boxes.</span><span class="zh">当图中只有部分物体标注了带方向的边界框时，S²Teacher 利用教师模型分步指导检测器训练。</span></p>
+            <div class="resources"><a href="https://ojs.aaai.org/index.php/AAAI/article/download/37634/41596" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-anomalypainter" data-topics="synthetic" data-kind="conference" data-keywords="AnomalyPainter">
+          <a class="thumbnail" href="images/AnomalyPainter.png" aria-label="View figure · AnomalyPainter">
+            <img src="images/AnomalyPainter.png" alt="AnomalyPainter figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI), 2026">AAAI 2026</span></div>
+            <h3>AnomalyPainter: Vision-Language-Diffusion Synergy for Realistic and Diverse Unseen Industrial Anomaly Synthesis</h3>
+            <p class="authors">Zhangyu Lai, Yilin Lu, Xinyang Li, <strong>Jianghang Lin</strong>, Yansong Qu, Ming Li, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">AnomalyPainter combines visual and language cues with diffusion models to synthesize new types of manufacturing defects for inspection.</span><span class="zh">AnomalyPainter 将视觉和语言线索融入扩散模型，为工业检测生成未见类型的缺陷样本。</span></p>
+            <div class="resources"><a href="https://ojs.aaai.org/index.php/AAAI/article/download/37501/41463" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-rias" data-topics="vision" data-kind="conference" data-keywords="RIAS">
+          <a class="thumbnail" href="images/RIAS.png" aria-label="View figure · RIAS">
+            <img src="images/RIAS.png" alt="RIAS figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the Chinese Conference on Pattern Recognition and Computer Vision (PRCV 2025), 2026">PRCV 2025 · Publ. 2026</span></div>
+            <h3>Referring Industrial Anomaly Segmentation</h3>
+            <p class="authors">Pengfei Yue, Xiaokang Jiang, Yilin Lu, <strong>Jianghang Lin</strong>, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao</p>
+            <p class="summary"><span class="en">A single product can have several different defects. This work uses a text description to identify and outline the particular defect an inspector asks for.</span><span class="zh">同一件产品可能有多种缺陷。这项工作根据文字描述，定位并分割检测人员指定的那一种缺陷。</span></p>
+            <div class="resources"><a href="https://link.springer.com/content/pdf/10.1007/978-981-95-5567-3_5.pdf" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/swagger-coder/RIAS-MVTec-Ref" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-dld-rl" data-topics="synthetic" data-kind="preprint" data-keywords="DLD-RL">
+          <a class="thumbnail" href="images/DLD-RL.png" aria-label="View figure · DLD-RL">
+            <img src="images/DLD-RL.png" alt="DLD-RL figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="arXiv preprint arXiv:2609.20844, 2026">arXiv 2026</span></div>
+            <h3>Boosting Deepresearch and LongContext Ability with Self-Generated Deepresearch Rollouts Traces</h3>
+            <p class="authors">Zihan Wang<sup>*</sup>, Hao Wang<sup>*</sup>, Boyuan Jiang, Yiqun Zhang, Shi Feng<sup>✉</sup>, Xiaocui Yang, Yiwen Ye, <strong>Jianghang Lin</strong>, Xiaozhong Ji, Jinghao Lin, Kai Wu</p>
+            <p class="summary"><span class="en">Even a failed search can provide useful training data. We pair distracting pages from failed searches with evidence from successful ones to train agents to answer questions across many documents.</span><span class="zh">搜索失败的轨迹也可以用来训练模型。我们保留失败搜索中容易误导模型的网页，再从成功搜索中补入关键证据，让智能体练习从多篇文档中找到答案。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2609.20844" target="_blank" rel="noopener">arXiv<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-mohallbench" data-topics="mllm" data-kind="preprint" data-keywords="MoHallBench">
+          <a class="thumbnail" href="images/MoHallBench.png" aria-label="View figure · MoHallBench">
+            <img src="images/MoHallBench.png" alt="MoHallBench figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="arXiv preprint arXiv:2607.01117, 2026">arXiv 2026</span></div>
+            <h3>MoHallBench: A Benchmark for Motion Hallucination in Video Large Language Models</h3>
+            <p class="authors">Sihan Chen, Jiale Li, <strong>Jianghang Lin</strong>, Mengyuan Liu<sup>✉</sup></p>
+            <p class="summary"><span class="en">Video models sometimes infer a familiar next step that never appears on screen. MoHallBench uses 11,306 clips and 40,493 question–answer pairs to test when models invent motion and why.</span><span class="zh">视频模型有时会根据熟悉的动作顺序，猜出画面中并未发生的下一步。MoHallBench 用 11,306 段视频和 40,493 组问答，检验模型在什么情况下会虚构动作，并分析原因。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2607.01117" target="_blank" rel="noopener">arXiv<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-active-saood" data-topics="vision" data-kind="preprint" data-keywords="Active-SAOOD">
+          <a class="thumbnail" href="images/Active-SAOOD.png" aria-label="View figure · Active-SAOOD">
+            <img src="images/Active-SAOOD.png" alt="Active-SAOOD figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="arXiv preprint arXiv:2605.10162, 2026">arXiv 2026</span></div>
+            <h3>Active-SAOOD: Active Sparsely Annotated Oriented Object Detection in Remote Sensing Images</h3>
+            <p class="authors">Yu Lin, <strong>Jianghang Lin</strong>, Kai Ye, Shengchuan Zhang, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">Active-SAOOD selects individual objects worth annotating in remote sensing images, where densely packed scenes make complete labeling expensive.</span><span class="zh">遥感图像里的物体往往密集，完整标注成本很高。Active-SAOOD 根据模型当前的学习情况，挑选值得标注的物体。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2605.10162" target="_blank" rel="noopener">arXiv<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-medicalentitytree" data-topics="mllm synthetic" data-selected data-kind="preprint" data-keywords="MET Medical Entity Tree">
+          <a class="thumbnail" href="images/MedicalEntityTree.png" aria-label="View figure · MET Medical Entity Tree">
+            <img src="images/MedicalEntityTree.png" alt="MET Medical Entity Tree figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="arXiv preprint arXiv:2604.25296, 2026">arXiv 2026</span></div>
+            <h3>Learning from Medical Entity Trees: An Entity-Centric Medical Data Engineering Framework for MLLMs</h3>
+            <p class="authors"><strong>Jianghang Lin<sup>*</sup></strong>, Haihua Yang<sup>*</sup>, Deli Yu, Kai Wu, Kai Ye, Jinghao Lin, Zihan Wang, Yuhang Wu, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">I built a hierarchy of diseases, anatomy, symptoms and imaging modalities from medical literature. We used it to select image–text pairs and generate questions, improving fine-grained recognition and clinical reasoning across six medical benchmarks.</span><span class="zh">我从医学文献中提取疾病、解剖部位、症状与成像方式等概念，构建医学实体树。我们用它筛选图文对、生成问题，在六项医学基准上提升了模型的细粒度识别与临床推理能力。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2604.25296" target="_blank" rel="noopener">arXiv<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-medxiaohe" data-topics="mllm synthetic" data-kind="report" data-keywords="MedXIAOHE Xiaohe Health ByteDance 小荷健康 医学多模态大模型 技术报告">
+          <a class="thumbnail" href="images/MedXIAOHE.png" aria-label="View figure · MedXIAOHE">
+            <img src="images/MedXIAOHE.png" alt="MedXIAOHE, figure 3. Cleaning medical text and image–text data for continual pretraining." loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Technical report, arXiv:2602.12705, 2026">Technical report 2026</span></div>
+            <h3>MedXIAOHE: A Comprehensive Recipe for Building Medical MLLMs</h3>
+            <p class="authors">ByteDance XiaoHe Medical AI</p>
+            <p class="credit"><strong>Jianghang Lin</strong> · <span class="en">Contributor, continual pretraining and data engineering</span><span class="zh">参与持续预训练与数据工程</span></p>
+            <p class="summary"><span class="en">This report describes how we trained and evaluated a multimodal model, including how we synthesized questions and answers from images and structured knowledge. I worked on continual pretraining and led the construction of the Medical Entity Tree.</span><span class="zh">这份报告介绍了多模态大模型的训练和评测方法，包括如何结合图像和结构化知识合成问答样本。我参与持续预训练，主导构建了医学实体树。</span></p>
+            <div class="resources"><a href="https://arxiv.org/abs/2602.12705" target="_blank" rel="noopener">arXiv<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-whatyouperceiveiswhatyouconceive" data-topics="mllm vision" data-selected data-kind="conference" data-keywords="What You Perceive">
+          <a class="thumbnail" href="images/WhatYouPerceiveIsWhatYouConceive.png" aria-label="View figure · What You Perceive">
+            <img src="images/WhatYouPerceiveIsWhatYouConceive.png" alt="What You Perceive figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 33rd ACM International Conference on Multimedia (ACM MM, Oral), 2025">ACM MM 2025</span><span class="oral">Oral</span></div>
+            <h3>What You Perceive Is What You Conceive: A Cognition-Inspired Framework for Open Vocabulary Image Segmentation</h3>
+            <p class="authors"><strong>Jianghang Lin</strong>, Yue Hu, Jiangtao Shen, Yunhang Shen, Liujuan Cao<sup>✉</sup>, Shengchuan Zhang, Rongrong Ji</p>
+            <p class="summary"><span class="en">A multimodal model first proposes the objects it sees. These concepts guide the segmentation model as it locates each object, including categories outside its training vocabulary.</span><span class="zh">多模态大模型先提出图中可能出现的物体类别，分割模型再根据这些概念勾勒物体的轮廓，识别训练词表之外的类别。</span></p>
+            <div class="resources"><a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754840" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-gaa" data-topics="synthetic" data-selected data-kind="conference" data-keywords="GAA">
+          <a class="thumbnail" href="images/GAA.jpg" aria-label="View figure · GAA">
+            <img src="images/GAA.jpg" alt="GAA figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 33rd ACM International Conference on Multimedia (ACM MM, Oral), 2025">ACM MM 2025</span><span class="oral">Oral</span></div>
+            <h3>Generate Aligned Anomaly: Region-Guided Few-Shot Anomaly Image-Mask Pair Synthesis for Industrial Inspection</h3>
+            <p class="authors">Yilin Lu<sup>*</sup>, <strong>Jianghang Lin<sup>*</sup></strong>, Linhuang Xie, Kai Zhao, Yansong Qu, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao, Rongrong Ji</p>
+            <p class="summary"><span class="en">Given a handful of examples, GAA generates a defect image together with a mask that marks where the defect appears. The pair can train an inspection model.</span><span class="zh">GAA 从少量样本中学习，成对生成缺陷图像与位置匹配的掩码，供工业检测模型训练。</span></p>
+            <div class="resources"><a href="https://dl.acm.org/doi/pdf/10.1145/3746027.3754920" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-eov-seg" data-topics="vision" data-kind="conference" data-keywords="EOV-Seg">
+          <a class="thumbnail" href="images/EOV-Seg.png" aria-label="View figure · EOV-Seg">
+            <img src="images/EOV-Seg.png" alt="EOV-Seg figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 39th AAAI Conference on Artificial Intelligence (AAAI), 2025">AAAI 2025</span></div>
+            <h3>EOV-Seg: Efficient Open-Vocabulary Panoptic Segmentation</h3>
+            <p class="authors">Hongwei Niu<sup>*</sup>, Jie Hu<sup>*</sup>, <strong>Jianghang Lin<sup>*</sup></strong>, Guannan Jiang, Shengchuan Zhang<sup>✉</sup></p>
+            <p class="summary"><span class="en">EOV-Seg aims to efficiently distinguish individual objects and background regions using an open set of category names.</span><span class="zh">EOV-Seg 研究如何在开放词汇条件下，高效地区分图像中的物体实例和背景区域。</span></p>
+            <div class="resources"><a href="https://ojs.aaai.org/index.php/AAAI/article/download/32669/34824" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/nhw649/EOV-Seg" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-scsd" data-topics="vision" data-kind="conference" data-keywords="SCSD">
+          <a class="thumbnail" href="images/SCSD.png" aria-label="View figure · SCSD">
+            <img src="images/SCSD.png" alt="SCSD figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 39th AAAI Conference on Artificial Intelligence (AAAI), 2025">AAAI 2025</span></div>
+            <h3>Exploring Semantic Consistency and Style Diversity for Domain Generalized Semantic Segmentation</h3>
+            <p class="authors">Hongwei Niu<sup>*</sup>, Linhuang Xie<sup>*</sup>, <strong>Jianghang Lin<sup>*</sup></strong>, Shengchuan Zhang<sup>✉</sup></p>
+            <p class="summary"><span class="en">How can a segmentation model recognize the same objects when image style changes? This work pairs consistent semantics with diverse visual styles during training.</span><span class="zh">当画面风格变化时，分割模型还能认出相同的物体吗？这项工作在训练时改变视觉风格，同时保持语义一致。</span></p>
+            <div class="resources"><a href="https://ojs.aaai.org/index.php/AAAI/article/download/32668/34823" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/nhw649/SCSD" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-u-sam" data-topics="vision" data-kind="conference" data-keywords="U-SAM">
+          <a class="thumbnail" href="images/U-SAM.png" aria-label="View figure · U-SAM">
+            <img src="images/U-SAM.png" alt="U-SAM figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2025">ICASSP 2025</span></div>
+            <h3>U-SAM: Upgrade Segment Anything Model With Semantic-Aware and Memory-Efficient</h3>
+            <p class="authors">Xiaofeng Jin, Jie Hu, <strong>Jianghang Lin</strong>, Shengchuan Zhang<sup>✉</sup>, Liujuan Cao</p>
+            <p class="summary"><span class="en">U-SAM explores how to give Segment Anything more semantic information while keeping its memory needs manageable.</span><span class="zh">U-SAM 研究如何让 Segment Anything 利用更多语义信息，同时控制显存开销。</span></p>
+            <div class="resources"><a href="https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&amp;arnumber=10889270" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-lrb-wrel" data-topics="vision" data-kind="preprint" data-keywords="LRB-WREL">
+          <a class="thumbnail" href="images/LRB-WREL.png" aria-label="View figure · LRB-WREL">
+            <img src="images/LRB-WREL.png" alt="LRB-WREL figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="arXiv preprint arXiv:2510.22760, 2025">arXiv 2025</span></div>
+            <h3>Understanding What Is Not Said: Referring Remote Sensing Image Segmentation with Scarce Expressions</h3>
+            <p class="authors">Kai Ye, Bowen Liu, <strong>Jianghang Lin</strong>, Jiayi Ji, Pingyang Dai, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">Detailed descriptions are costly to collect for satellite imagery. This work combines a few precise expressions with readily available class names to train a segmentation model.</span><span class="zh">为遥感图像编写精细描述成本较高。这项工作将少量准确描述与易得的类别名称结合，训练指代分割模型。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2510.22760" target="_blank" rel="noopener">arXiv<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-reward-models" data-kind="preprint" data-keywords="AwesomeRM 奖励模型 综述 大语言模型">
+          <a class="thumbnail" href="images/RewardModels.svg" aria-label="View reward model taxonomy">
+            <img src="images/RewardModels.svg" alt="Overview of discriminative, generative and implicit reward models" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="TechRxiv preprint, 2025, doi:10.36227/techrxiv.176689979.98790639/v1">TechRxiv 2025</span></div>
+            <h3>Good Teachers, Better Students: A Survey of Reward Models for LLM</h3>
+            <p class="authors">Linhao Wang, Zihan Wang, Jinghao Lin, Qiwei Zeng, Jingdan Zhang, Tianrun Wu, Xuanhao Zhang, Junjie Li, Zijing Wang, Yongkang Liu, Shi Feng, Yi Yan, Hao Wang, Yuchen Li, Guoqing Chen, Yiqun Zhang, Peidong Wang, Xiaozhong Ji, <strong>Jianghang Lin</strong>, Xiaobin Hu</p>
+            <p class="summary"><span class="en">Reward models can select training data, guide reinforcement learning and rank candidate answers. This survey compares how different models learn to give feedback and how researchers test whether that feedback generalizes.</span><span class="zh">奖励模型可以筛选训练数据、指导强化学习，也可以在推理时给候选答案排序。这篇综述比较了不同模型如何学习给出反馈，以及如何检验这些反馈能否用于新任务。</span></p>
+            <div class="resources"><a href="https://doi.org/10.36227/techrxiv.176689979.98790639/v1" target="_blank" rel="noopener">DOI<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/linjh1118/AwesomeRM" target="_blank" rel="noopener">Resources<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-wsovod" data-topics="vision" data-selected data-kind="conference" data-keywords="WSOVOD">
+          <a class="thumbnail" href="images/WSOVOD.png" aria-label="View figure · WSOVOD">
+            <img src="images/WSOVOD.png" alt="WSOVOD figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 38th AAAI Conference on Artificial Intelligence (AAAI), 2024">AAAI 2024</span></div>
+            <h3>Weakly Supervised Open-Vocabulary Object Detection</h3>
+            <p class="authors"><strong>Jianghang Lin</strong>, Yunhang Shen, Bingquan Wang, Shaohui Lin, Ke Li, Liujuan Cao<sup>✉</sup></p>
+            <p class="summary"><span class="en">WSOVOD learns from labels that say which objects appear in an image, without requiring a box around each one. It extends detection to new concepts across datasets.</span><span class="zh">WSOVOD 利用图像级标签训练检测器，无需逐个标注物体边界框，还能跨数据集检测新类别。</span></p>
+            <div class="resources"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/28127/28257" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/HunterJ-Lin/WSOVOD" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-asris" data-topics="vision" data-kind="conference" data-keywords="ASRIS">
+          <a class="thumbnail" href="images/ASRIS.jpg" aria-label="View figure · ASRIS">
+            <img src="images/ASRIS.jpg" alt="ASRIS figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 32nd ACM International Conference on Multimedia (ACM MM), 2024">ACM MM 2024</span></div>
+            <h3>Adaptive Selection based Referring Image Segmentation</h3>
+            <p class="authors">Pengfei Yue<sup>*</sup>, <strong>Jianghang Lin<sup>*</sup></strong>, Shengchuan Zhang<sup>✉</sup>, Jie Hu, Yilin Lu, Hongwei Niu, Haixin Ding, Yan Zhang, Guannan Jiang, Liujuan Cao, Rongrong Ji</p>
+            <p class="summary"><span class="en">The model uses a referring expression to select a target among several candidates and outline it at the pixel level.</span><span class="zh">模型根据指代表达从多个候选对象中选出目标，并在像素级勾勒它的轮廓。</span></p>
+            <div class="resources"><a href="https://dl.acm.org/doi/pdf/10.1145/3664647.3680850" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/swagger-coder/ASDA" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-goi" data-topics="vision" data-kind="conference" data-keywords="GOI">
+          <a class="thumbnail" href="images/GOI.png" aria-label="View figure · GOI">
+            <img src="images/GOI.png" alt="GOI figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="Proceedings of the 32nd ACM International Conference on Multimedia (ACM MM), 2024">ACM MM 2024</span></div>
+            <h3>GOI: Find 3D Gaussians of Interest with an Optimizable Open-vocabulary Semantic-space Hyperplane</h3>
+            <p class="authors">Yansong Qu<sup>*</sup>, Shaohui Dai<sup>*</sup>, Xinyang Li, <strong>Jianghang Lin</strong>, Liujuan Cao<sup>✉</sup>, Shengchuan Zhang, Rongrong Ji</p>
+            <p class="summary"><span class="en">GOI uses a text query to select the 3D Gaussians that represent an object of interest in a reconstructed scene.</span><span class="zh">GOI 根据文字查询，在重建场景中选出表示目标物体的三维高斯。</span></p>
+            <div class="resources"><a href="https://dl.acm.org/doi/pdf/10.1145/3664647.3680852" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/Quyans/GOI-Hyperplane" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+        <article class="paper" id="p-huwsod" data-topics="vision" data-kind="preprint" data-keywords="HUWSOD">
+          <a class="thumbnail" href="images/HUWSOD.png" aria-label="View figure · HUWSOD">
+            <img src="images/HUWSOD.png" alt="HUWSOD figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="arXiv preprint arXiv:2406.19394, 2024">arXiv 2024</span></div>
+            <h3>HUWSOD: Holistic Self-training for Unified Weakly Supervised Object Detection</h3>
+            <p class="authors"><strong>Jianghang Lin</strong>, Zebo Hong, Yunhang Shen, Liujuan Cao<sup>✉</sup>, Rongrong Ji</p>
+            <p class="summary"><span class="en">HUWSOD learns to propose object locations and refine detections from image-level labels, without a separate offline stage for proposing regions.</span><span class="zh">HUWSOD 从图像级标签中学习提出候选区域并改进检测结果，省去离线生成候选区域的步骤。</span></p>
+            <div class="resources"><a href="https://arxiv.org/pdf/2406.19394" target="_blank" rel="noopener">arXiv<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/shenyunhang/HUWSOD" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a></div>
+          </div>
+        </article>
+        <article class="paper" id="p-activeteacher" data-topics="vision" data-selected data-kind="conference" data-keywords="Active Teacher">
+          <a class="thumbnail" href="images/ActiveTeacher.png" aria-label="View figure · Active Teacher">
+            <img src="images/ActiveTeacher.png" alt="Active Teacher figure" loading="lazy" decoding="async"><svg class="icon"><use href="#expand"/></svg>
+          </a>
+          <div class="metadata">
+            <div class="venue"><span title="IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022">CVPR 2022</span></div>
+            <h3>Active Teacher for Semi-Supervised Object Detection</h3>
+            <p class="authors">Peng Mi<sup>*</sup>, <strong>Jianghang Lin<sup>*</sup></strong>, Yiyi Zhou<sup>*</sup>, Yunhang Shen, Gen Luo, Xiaoshuai Sun, Liujuan Cao<sup>✉</sup>, Rongrong Fu, Qiang Xu, Rongrong Ji</p>
+            <p class="summary"><span class="en">With a limited labeling budget, which images should be annotated next? Active Teacher makes that choice part of the teacher–student training loop for object detection.</span><span class="zh">标注预算有限时，下一批该标哪些图片？Active Teacher 把样本选择纳入目标检测的教师与学生模型迭代训练过程。</span></p>
+            <div class="resources"><a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Mi_Active_Teacher_for_Semi-Supervised_Object_Detection_CVPR_2022_paper.pdf" target="_blank" rel="noopener">PDF<svg class="icon"><use href="#out"/></svg></a> <a href="https://github.com/HunterJ-Lin/ActiveTeacher" target="_blank" rel="noopener">Code<svg class="icon"><use href="#out"/></svg></a><small><span class="en">* Equal contribution</span><span class="zh">* 共同一作</span></small></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" hidden>
+        <p class="en">No publications match these filters.</p><p class="zh">没有符合条件的论文。</p>
+        <button type="button" class="quiet-link" id="reset"><span class="en">Clear filters</span><span class="zh">清除筛选条件</span></button>
+      </div>
+      <button class="more js-only" id="more" type="button" aria-controls="papers" hidden><span></span><svg class="icon"><use href="#down"/></svg></button>
+      <dialog id="detail" aria-labelledby="paper-name">
+        <button type="button" class="close" aria-label="Close"><svg class="icon"><use href="#cross"/></svg></button>
+        <div class="detail-body"></div>
+        <button class="copy-cite" type="button"><svg class="icon"><use href="#copy"/></svg><span class="en">Copy citation</span><span class="zh">复制引用</span></button>
+        <div id="copy-status" role="status"></div>
+      </dialog>
+    </section>
+
+    <section class="block wrap" id="biography">
+      <div class="section-head"><h2><span class="en">Experience</span><span class="zh">个人经历</span></h2></div>
+      <div class="history">
+        <div class="profile">
+          <img loading="lazy" src="images/avatar_white.jpg" alt="Jianghang Lin" width="108" height="126">
+          <h3><span class="en">Jianghang Lin</span><span class="zh">林将航</span></h3>
+          <p class="en">At <a href="https://en.xmu.edu.cn/">Xiamen University</a>, I work in the Key Laboratory of Multimedia Trusted Perception and Efficient Computing, Ministry of Education, advised by <a href="https://mac.xmu.edu.cn/ljcao/">Prof. Liujuan Cao</a> and <a href="https://mac.xmu.edu.cn/rrji_en/">Prof. Rongrong Ji</a>.</p>
+          <p class="zh">我在<a href="https://en.xmu.edu.cn/">厦门大学</a>多媒体可信感知与高效计算教育部重点实验室攻读计算机科学与技术博士学位，导师是<a href="https://mac.xmu.edu.cn/ljcao/">曹刘娟教授</a>和<a href="https://mac.xmu.edu.cn/rrji_en/">纪荣嵘教授</a>。</p>
+          <p class="en">I started by asking how much a detector could learn from image labels alone. Today I study which examples help multimodal models reason about what they see, and how to synthesize those examples when real data is scarce.</p>
+          <p class="zh">我最初研究模型能否仅凭图像级标签学会定位物体。现在，我关注哪些训练样本能帮助多模态大模型依据画面推理，以及在真实样本不足时如何合成这些数据。</p>
+          <div class="projects" id="projects">
+            <h3><span class="en">Selected projects</span><span class="zh">研究项目</span></h3>
+            <section>
+              <h4>InterAgent</h4>
+              <p class="en">For reasoning segmentation, I worked on how a model decides where to prompt next and when to stop refining a mask. We added reasoning queries to HQSeg and DAVIS.</p>
+              <p class="zh">在交互式推理分割中，我参与研究模型如何选择下一次提示的位置、何时停止修改掩码。我们为 HQSeg 和 DAVIS 补充了推理问题和类别标注。</p>
+            </section>
+            <section>
+              <h4><span class="en">Efficient vision models · STI 2030</span><span class="zh">高效通用视觉模型 · 科技创新 2030</span></h4>
+              <p class="en">For China’s Next Generation AI project, I studied how classification, segmentation and depth estimation can share one backbone within a fixed compute budget.</p>
+              <p class="zh">在“新一代人工智能”重大项目中，我研究如何让分类、分割和深度估计共用一个骨干网络，在算力受限时减少任务间的干扰。</p>
+            </section>
+            <section>
+              <h4><span class="en">Pallet perception · KION Group</span><span class="zh">智能叉车托盘感知 · 凯傲集团</span></h4>
+              <p class="en">I led the vision team, combining 3D point clouds and RGB images to locate pallets, align forklift forks and detect damage.</p>
+              <p class="zh">我负责视觉方向，带领团队融合三维点云与 RGB 图像，估计托盘位置、辅助叉齿对准并检测托盘损坏。</p>
+            </section>
+          </div>
+        </div>
+        <div class="timeline">
+          <h3><span class="en">Research &amp; industry</span><span class="zh">研究与实习</span></h3>
+          <ol>
+            <li><time>2026.07 – <span class="en">Now</span><span class="zh">至今</span></time>
+              <div><a href="https://naive.ai/en/">Naive AI</a>
+                <p><span class="en">Research intern · AI for AI</span><span class="zh">研究实习生 · AI 辅助研发</span> · <a href="https://naive.ai/en/research/">Naive-N0.5-Flash ↗</a></p>
+                <p class="en">I turn training bugs and fixes from open-source projects into reproducible Harbor tasks. I design checks for whether an agent trained a model, delivered it and reproduced its evaluation.</p>
+                <p class="zh">我把开源项目中的训练问题和修复方案改造成可复现的 Harbor 任务，设计验证规则，检查智能体是否实际训练并交付模型、能否复现评测结果。</p>
+                <details>
+                  <summary><span class="en">AutoResearch training data</span><span class="zh">AutoResearch 训练数据</span></summary>
+                  <p class="en">The data pipeline produced 20,000 MLE-bench examples and 33,000 PostTrainBench examples. For Terminal-Bench 4.0 tasks, we developed solutions and checks separately and tested each check against both correct and incorrect solutions.</p>
+                  <p class="zh">我搭建的数据管线生成了 2 万条 MLE-bench 样本和 3.3 万条 PostTrainBench 样本。构建 Terminal-Bench 4.0 任务时，我们分开编写解法和验证程序，再用正确与错误解法分别检验评分规则。</p>
+                </details></div></li>
+            <li><time>2025.05 – 2026.04</time>
+              <div><a href="https://www.bytedance.com/en/"><span class="en">ByteDance · Xiaohe Health</span><span class="zh">字节跳动 · 抖音小荷健康</span></a>
+                <p><span class="en">Research intern · Soaring Star Talent Program, Shanghai</span><span class="zh">研究实习生 · 筋斗云人才计划，上海</span> · <a href="#p-medxiaohe">MedXIAOHE ↑</a></p>
+                <p class="en">I led the construction of the <a href="#p-medicalentitytree">Medical Entity Tree</a>, organizing over a million clinical concepts to find gaps in the training data and generate examples for rare conditions.</p>
+                <p class="zh">我主导构建了覆盖百万级医学概念的<a href="#p-medicalentitytree">医学实体树</a>，用它检查训练数据的知识覆盖情况，并为罕见疾病等长尾概念补充样本。</p>
+                <details>
+                  <summary><span class="en">Pretraining and evaluation</span><span class="zh">持续预训练与评测</span></summary>
+                  <p class="en">I built data pipelines and optimized training for medical multimodal models at a scale of over 600 billion tokens. I also helped standardize evaluation across more than 30 public and internal benchmarks.</p>
+                  <p class="zh">我负责医学多模态模型持续预训练的数据建设和训练优化，支持超过 6000 亿 token 的训练，并参与统一 30 多个公开和内部基准的评测流程。</p>
+                </details></div></li>
+            <li><time>2024.01 – 2024.05</time>
+              <div><a href="https://www.catl.com/en/"><span class="en">CATL</span><span class="zh">宁德时代</span></a>
+                <p class="en">Research intern · Industrial defect detection, Intelligent Manufacturing, Ningde</p><p class="zh">研究实习生 · 宁德，智能制造部门，工业缺陷检测</p></div></li>
+            <li><time>2022.12 – 2023.05</time>
+              <div><a href="https://www.catl.com/en/"><span class="en">CATL</span><span class="zh">宁德时代</span></a>
+                <p class="en">Research intern · Efficient data annotation, Intelligent Manufacturing, Ningde</p><p class="zh">研究实习生 · 宁德，智能制造部门，高效数据标注</p></div></li>
+            <li><time>2022.02 – 2022.08</time>
+              <div><a href="https://open.youtu.qq.com/#/open"><span class="en">Tencent Youtu Lab · CSIG</span><span class="zh">腾讯优图实验室 · CSIG</span></a>
+                <p class="en">Research intern · Open-vocabulary perception with <a href="https://shenyunhang.github.io/">Dr. Yunhang Shen</a>, Shanghai</p><p class="zh">研究实习生 · 上海，跟随 <a href="https://shenyunhang.github.io/">Yunhang Shen 博士</a>研究开放词汇感知</p>
+                <p class="en">I led <a href="#p-wsovod">WSOVOD</a> (AAAI 2024), combining image-level labels across datasets so detectors can locate objects from categories they have never seen in training.</p>
+                <p class="zh">我主导提出 <a href="#p-wsovod">WSOVOD</a>（AAAI 2024），利用多个数据集的图像级标签，训练检测器定位未见类别的物体。</p></div></li>
+            <li><time>2020.07 – 2020.09</time>
+              <div><a href="https://www.ruijienetworks.com/"><span class="en">Ruijie Networks</span><span class="zh">锐捷网络</span></a>
+                <p class="en">Development intern · Routing algorithms, Internet Products, Fuzhou</p><p class="zh">开发实习生 · 福州，互联网产品部门，路由算法</p></div></li>
+          </ol>
+          <h3><span class="en">Education</span><span class="zh">教育背景</span></h3>
+          <ol>
+            <li><time>2023.09 – <span class="en">Now</span><span class="zh">至今</span></time>
+              <div><a href="https://en.xmu.edu.cn/"><span class="en">Xiamen University</span><span class="zh">厦门大学</span></a>
+                <p class="en">Ph.D. in Computer Science and Technology · Expected June 2027</p><p class="zh">计算机科学与技术博士在读，预计 2027 年 6 月毕业</p></div></li>
+            <li><time>2020.09 – 2023.06</time>
+              <div><a href="https://en.xmu.edu.cn/"><span class="en">Xiamen University</span><span class="zh">厦门大学</span></a>
+                <p class="en">M.S. in Pattern Recognition and Intelligent Systems</p><p class="zh">模式识别与智能系统硕士</p></div></li>
+            <li><time>2016.09 – 2020.06</time>
+              <div><a href="https://en.fzu.edu.cn/"><span class="en">Fuzhou University</span><span class="zh">福州大学</span></a>
+                <p class="en">B.S. in Software Engineering · ACM Collaborative Innovation Lab</p><p class="zh">软件工程学士 · ACM 协同创新实验室</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="block wrap" id="honors_and_awards">
+      <div class="section-head"><h2><span class="en">Honors &amp; awards</span><span class="zh">荣誉与奖项</span></h2></div>
+      <ul class="awards">
+        <li><time>2025</time><span class="en">National Scholarship for Doctoral Students</span><span class="zh">博士研究生国家奖学金</span></li>
+        <li><time>2025</time><span class="en">First Prize · National Finals, China Youth Science and Technology Innovation Challenge</span><span class="zh">中国青年科技创新“揭榜挂帅”擂台赛全国一等奖</span></li>
+        <li><time>2023–2027</time><span class="en">Nanqiang Outstanding Doctoral Student Program · Xiamen University</span><span class="zh">厦门大学“南强优秀博士生”培养计划</span></li>
+        <li><time>2019</time><span class="en">Second Prize · National Finals, China Software Cup Software Design Competition</span><span class="zh">“中国软件杯”大学生软件设计大赛全国二等奖</span></li>
+        <li><time>2019</time><span class="en">Second Prize · National Finals, China College Students’ Service Outsourcing Innovation and Entrepreneurship Competition</span><span class="zh">全国大学生服务外包创新创业大赛全国二等奖</span></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="en">Contact</span><span class="zh">联系方式</span></h2>
+        <a href="#home" class="quiet-link"><span class="en">Back to top</span><span class="zh">回到顶部</span><svg class="icon up"><use href="#down"/></svg></a>
+      </div>
+      <div class="contacts">
+        <div>
+          <a href="mailto:hunterjlin007@gmail.com">hunterjlin007@gmail.com <svg class="icon"><use href="#out"/></svg></a>
+          <a href="mailto:hunterjlin007@stu.xmu.edu.cn">hunterjlin007@stu.xmu.edu.cn <svg class="icon"><use href="#out"/></svg></a>
+        </div>
+      </div>
+      <div class="colophon">
+        <span>© Jianghang Lin · 林将航</span>
+        <span><span class="en">Last updated</span><span class="zh">最后更新</span> <time id="updated" datetime="2026-12-20T02:53:00+08:00">2026.12.20 · 02:53 UTC+8</time></span>
+      </div>
+    </div>
+  </footer>
 </body>
+</html>
